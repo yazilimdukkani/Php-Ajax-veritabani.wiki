@@ -1,0 +1,1 @@
+Ajax ile işlemler yaptım
